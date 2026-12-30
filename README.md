@@ -3,7 +3,7 @@
 
 Building resilient, zero-dependency backend systems, hardening cloud-native infrastructure, and uncovering critical business logic flaws across global platforms. 
 
-🔗 **[Download Technical Security Dossier (PDF)](https://github.com/Fes-myback1331/Fes-myback1331/blob/main/Security_Engineering_Dossier-v4.pdf)** • **[LinkedIn](https://www.linkedin.com/in/su-mitokrondria-7a53803ba/)** • **[Email](mailto:coolingthesun133i@proton.me)**
+🔗 **[Download Technical Security Dossier (PDF)](https://github.com/Fes-myback1331/Fes-myback1331/blob/main/Security_Engineering_Dossier-v2.pdf)** • **[LinkedIn](https://www.linkedin.com/in/su-mitokrondria-7a53803ba/)** • **[Email](mailto:coolingthesun133i@proton.me)**
 
 ---
 
@@ -45,8 +45,8 @@ Building resilient, zero-dependency backend systems, hardening cloud-native infr
 ### 🏆 Credentials & Verification Hub
 | Program / Issuer | Focus & Recognition | Link |
 | :--- | :--- | :--- |
-| **IDCamp(Indosat Ooredoo Hutchison Digital Camp) Industry Expert** | Top 100 Recognition across two Expert specialization tracks | [View Credential](https://drive.google.com/drive/folders/1LaUP1qSA0ZIg2g97oU6Kv5teMxMw-_sJ) |
-| **IDCAMP - Cisco Networking Academy** | Cybersecurity & Network Infrastructure Certification | [View Credential](https://drive.google.com/drive/folders/1LaUP1qSA0ZIg2g97oU6Kv5teMxMw-_sJ) |
+| **IDCamp(Indosat Ooredoo Hutchison Digital Camp) Industry Expert** | Top 100 Recognition across two Expert specialization tracks | [View Credential](https://drive.google.com/file/d/1bioNKxLadYVAi35VC7cNrNmXwkQxFfzw/view?usp=sharing) |
+| **IDCAMP - Cisco Networking Academy** | Cybersecurity & Network Infrastructure Certification | [View Credential](https://drive.google.com/file/d/1WtIZZ6Bk2cKmjHAJ5fOiQe8qGqcNd6Aj/view?usp=sharing) |
 | **HackerOne & YesWeHack** | Verified Security Researcher (US & EU Bug Bounty Disclosures) | [HackerOne](https://hackerone.com/camilla1299) • [YesWeHack](https://yeswehack.com/hunters/Camilla1299) |
 
 ---
