@@ -44,8 +44,8 @@ Building resilient, zero-dependency backend systems, hardening cloud-native infr
 ### 🏆 Credentials & Verification Hub
 | Program / Issuer | Focus & Recognition | Link |
 | :--- | :--- | :--- |
-| **IDCamp Industry Expert** | Top 100 Recognition across two Expert specialization tracks | [View Credential](#) |
-| **Cisco Networking Academy** | Cybersecurity & Network Infrastructure Certification | [View Credential](#) |
+| **IDCamp(Indosat Ooredoo Hutchison Digital Camp) Industry Expert** | Top 100 Recognition across two Expert specialization tracks | [View Credential](#) |
+| **IDCAMP - Cisco Networking Academy** | Cybersecurity & Network Infrastructure Certification | [View Credential](#) |
 | **HackerOne & YesWeHack** | Verified Security Researcher (US & EU Bug Bounty Disclosures) | [HackerOne](#) • [YesWeHack](#) |
 
 ---
