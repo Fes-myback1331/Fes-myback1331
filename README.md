@@ -1,15 +1,16 @@
 # Hi There, I'm M. Surya
 **AI-Native Backend & Security Engineer | Offensive API Researcher | Zero-Trust Systems Architect**
 
-Building resilient, zero-dependency backend systems, hardening cloud-native infrastructure, and uncovering critical business logic flaws across global platforms.
+Building resilient, zero-dependency backend systems, hardening cloud-native infrastructure, and uncovering critical business logic flaws across global platforms. 
 
-🔗 **[Download Technical Security Dossier (PDF)](#)** • **[LinkedIn](https://www.linkedin.com/in/su-mitokrondria-7a53803ba/)** • **[Email](mailto:your-email@example.com)**
+🔗 **[Download Technical Security Dossier (PDF)](https://github.com/Fes-myback1331/Fes-myback1331/blob/main/Security_Engineering_Dossier-v4.pdf)** • **[LinkedIn](https://www.linkedin.com/in/su-mitokrondria-7a53803ba/)** • **[Email](mailto:your-email@example.com)**
 
 ---
 
-### ⚡ Engineering Philosophy: AI-Native with Zero Blind Trust
+### ⚡ Engineering Philosophy: 
 * **High-Velocity Delivery:** Leveraging modern AI engineering workflows to accelerate system prototyping, threat modeling, documentation, and load-testing suites without compromising architectural rigor.
 * **Security-Audited Execution:** Applying strict manual code review, boundary validation, and defensive design principles to eliminate AI-introduced vulnerabilities while hardening production ML/AI pipelines against adversarial manipulation.
+* **Advanced Prompt Engineering & Context Architecture**: Designs deterministic system prompts, structured output schemas, and multi-step context pipelines to extract maximum precision and development speed from LLMs.
 
 ---
 
@@ -29,7 +30,7 @@ Building resilient, zero-dependency backend systems, hardening cloud-native infr
 ---
 
 ### 🎯 Offensive Security & Vulnerability Research
-* **Notion Inc. (HackerOne):** Identified and responsibly disclosed a critical Broken Object Level Authorization (BOLA) / business logic vulnerability in a production document synchronization API, preventing unauthorized workspace ownership takeover.
+* **Notion Inc. (HackerOne):** Identified and responsibly disclosed a critical Broken Object Level Authorization (BOLA) / business logic vulnerability in a production document synchronization API, preventing unauthorized workspace ownership takeover(The simulation is on [BOLA / IDOR Logic Flaw Simulation Lab](https://github.com/Fes-myback1331/bola-collaborativeapp-sandbox))
 * **Infomaniak (YesWeHack — Resolved):** Uncovered and verified the remediation of a valid security vulnerability affecting a major European cloud and productivity provider via YesWeHack.
 * **Cryptographic & CTF Exploitation:** Reverse-engineered predictable Pseudo-Random Number Generator (PRNG) implementations to recover internal state and bypass cryptographic access controls.
 
@@ -44,9 +45,9 @@ Building resilient, zero-dependency backend systems, hardening cloud-native infr
 ### 🏆 Credentials & Verification Hub
 | Program / Issuer | Focus & Recognition | Link |
 | :--- | :--- | :--- |
-| **IDCamp(Indosat Ooredoo Hutchison Digital Camp) Industry Expert** | Top 100 Recognition across two Expert specialization tracks | [View Credential](#) |
-| **IDCAMP - Cisco Networking Academy** | Cybersecurity & Network Infrastructure Certification | [View Credential](#) |
-| **HackerOne & YesWeHack** | Verified Security Researcher (US & EU Bug Bounty Disclosures) | [HackerOne](#) • [YesWeHack](#) |
+| **IDCamp(Indosat Ooredoo Hutchison Digital Camp) Industry Expert** | Top 100 Recognition across two Expert specialization tracks | [View Credential](https://drive.google.com/drive/folders/1LaUP1qSA0ZIg2g97oU6Kv5teMxMw-_sJ) |
+| **IDCAMP - Cisco Networking Academy** | Cybersecurity & Network Infrastructure Certification | [View Credential](https://drive.google.com/drive/folders/1LaUP1qSA0ZIg2g97oU6Kv5teMxMw-_sJ) |
+| **HackerOne & YesWeHack** | Verified Security Researcher (US & EU Bug Bounty Disclosures) | [HackerOne](https://hackerone.com/camilla1299) • [YesWeHack](https://yeswehack.com/hunters/Camilla1299) |
 
 ---
 
